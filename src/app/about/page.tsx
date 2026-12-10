@@ -98,6 +98,10 @@ export default function AboutPage() {
             <p className="mt-2 text-sm leading-6 text-paper/80">
               {site.email}
               <br />
+              <a href={site.whatsappUrl} target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-white">
+                WhatsApp — {site.phoneDisplay}
+              </a>
+              <br />
               {site.location} · {site.remote}
             </p>
             <Link

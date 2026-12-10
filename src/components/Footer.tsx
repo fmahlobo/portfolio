@@ -60,6 +60,16 @@ export default function Footer() {
                 {site.email}
               </a>
             </li>
+            <li>
+              <a
+                href={site.whatsappUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="text-ink/80 hover:text-olive-dark hover:underline hover:underline-offset-4"
+              >
+                WhatsApp — {site.phoneDisplay}
+              </a>
+            </li>
             {socialEntries.map(([name, url]) => (
               <li key={name}>
                 <a

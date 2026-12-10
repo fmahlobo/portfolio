@@ -37,6 +37,22 @@ export default function ContactPage() {
             </div>
             <div>
               <dt className="font-mono text-[0.7rem] tracking-[0.18em] text-muted uppercase">
+                WhatsApp
+              </dt>
+              <dd className="mt-1">
+                <a
+                  href={site.whatsappUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-base font-medium text-olive-dark underline underline-offset-4 hover:text-olive"
+                >
+                  {site.phoneDisplay}
+                </a>
+                <span className="block text-xs text-muted">Opens WhatsApp with a message ready.</span>
+              </dd>
+            </div>
+            <div>
+              <dt className="font-mono text-[0.7rem] tracking-[0.18em] text-muted uppercase">
                 Location
               </dt>
               <dd className="mt-1 text-base text-ink">
