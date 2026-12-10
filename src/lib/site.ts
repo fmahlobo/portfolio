@@ -57,6 +57,7 @@ export const projects: Project[] = [
       "A web app for exploring football data — turning match stats and trends into clear, decision-ready views.",
     outcome: "Built to make complex football data readable at a glance.",
     stack: ["Next.js", "TypeScript", "Data Visualization"],
+    liveUrl: "https://football-predictions-azure.vercel.app/",
   },
   {
     slug: "llm-fine-tuning",
