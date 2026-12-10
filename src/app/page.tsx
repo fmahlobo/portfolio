@@ -85,7 +85,7 @@ export default function Home() {
           number="01"
           eyebrow="Selected work"
           title="Things I've built & shipped"
-          intro="A selection of projects across web apps, websites and integrations. Talk to me about yours — full case studies available on request."
+          intro="Selected work across AI systems, data and hardware — privately-run language models, football analytics, API integrations, and an Arduino security build. Different domains, one thread: collect data, model it, integrate it, present it clearly."
         />
         <div className="grid gap-6 md:grid-cols-2">
           {featured.map((project, i) => (
@@ -174,10 +174,10 @@ export default function Home() {
         <div className="grid gap-10 md:grid-cols-[1.2fr_1fr]">
           <div className="max-w-prose space-y-4 leading-8 text-ink/80">
             <p>
-              I&apos;m <strong className="font-semibold text-ink">{site.name}</strong>, a{" "}
-              {site.title.toLowerCase()} in {site.location}, working remotely worldwide. I build
-              practical AI systems — privately-run language models, data tools like Football
-              Analytics, and the web and desktop products around them.
+              I&apos;m <strong className="font-semibold text-ink">{site.name}</strong>, an AI
+              developer &amp; creator in {site.location}, working remotely worldwide. I build
+              practical AI systems — privately-run language models, API integrations, data
+              tools like Football Analytics, and the web and desktop products around them.
             </p>
             <p>
               From mentoring Python students at WeThinkCode to integrating LLMs into

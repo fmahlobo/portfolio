@@ -11,7 +11,7 @@
 export const site = {
   name: "Fortunate T Mahlobo",
   initials: "FM",
-  title: "Developer & Creator",
+  title: "AI Developer & Creator",
   email: "fmahlobo@gmail.com",
   location: "Johannesburg, ZA",
   remote: "Remote worldwide",
@@ -19,10 +19,10 @@ export const site = {
   // Set NEXT_PUBLIC_SITE_URL in production (e.g. your Vercel / custom domain URL).
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   description:
-    "Fortunate T Mahlobo is a developer & creator in Johannesburg (remote worldwide) building practical AI systems — privately-run LLMs, fine-tuning and integrations, data analytics, and web/desktop products.",
+    "Fortunate T Mahlobo is an AI developer & creator in Johannesburg (remote worldwide) building practical AI systems — privately-run LLMs, fine-tuning and integrations, data analytics, and web/desktop products.",
   heroLine: "builds practical intelligent systems.",
   heroSub:
-    "I'm Fortunate T Mahlobo — a developer & creator in Johannesburg, working remotely worldwide. I help teams and clients deploy private LLMs, integrate AI into products, and turn data into clear, useful tools — on the web, on the desktop, and locally.",
+    "I'm Fortunate T Mahlobo — an AI developer & creator in Johannesburg, working remotely worldwide. I help teams and clients deploy private LLMs, integrate AI into products, and turn data into clear, useful tools — on the web, on the desktop, and locally.",
   responseNote: "Replies within 1–2 business days.",
   // Real profile URLs; empty strings hide the link automatically.
   socials: {

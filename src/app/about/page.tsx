@@ -21,18 +21,12 @@ export default function AboutPage() {
       <div className="mt-10 grid gap-12 md:grid-cols-[1.4fr_1fr]">
         <div className="max-w-prose space-y-5 leading-8 text-ink/85">
           <p>
-            I&apos;m <strong className="font-semibold text-ink">{site.name}</strong> — a{" "}
-            {site.title.toLowerCase()} in {site.location}, working remotely worldwide. I build
-            practical intelligent systems: privately-run language models, the data tools
-            behind them, and the web and desktop products people actually use.
-          </p>
-          <p>
-            My path runs from Python to applied AI to products. I started by mentoring
-            aspiring developers at WeThinkCode, then set up and integrated LLMs on private
-            servers for e-commerce at GrowX. Today I build for clients and teams —
-            fine-tuning models, data analytics (like my Football Analytics app), API
-            integrations, and the occasional piece of hardware, from an Arduino infrared
-            alarm to local AI setups.
+            I&apos;m <strong className="font-semibold text-ink">{site.name}</strong>, an AI
+            developer &amp; creator in {site.location}, working remotely worldwide. I build
+            practical intelligent systems — privately-run language models, API integrations,
+            data tools, and the web/desktop products around them. My path runs from mentoring
+            Python students at WeThinkCode to integrating LLMs into e-commerce at GrowX, and
+            today I build for clients and teams in AI, data and web. Open to work — say hello.
           </p>
           <p>
             I&apos;m currently <strong className="font-semibold text-ink">{site.availability.toLowerCase()}</strong>{" "}

@@ -5,7 +5,7 @@ import { projects, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Work",
-  description: `Selected work by ${site.name} — web applications, websites and frontend engineering.`,
+  description: `Selected work by ${site.name} — AI systems, data analytics, API integrations and embedded builds.`,
 };
 
 export default function WorkPage() {
@@ -16,9 +16,9 @@ export default function WorkPage() {
         Things I&apos;ve built &amp; shipped
       </h1>
       <p className="mt-4 max-w-2xl leading-7 text-ink/75">
-        Web applications, websites and integrations — built with modern tools, care for
-        accessibility, and a focus on outcomes. Full case studies and references available
-        on request.
+        Selected work across AI systems, data and hardware — privately-run language models,
+        football analytics, API integrations, and an Arduino security build. Different
+        domains, one thread: collect data, model it, integrate it, present it clearly.
       </p>
 
       <div className="mt-12 grid gap-6 md:grid-cols-2">
