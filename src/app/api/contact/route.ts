@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
  * Contact form endpoint.
  *
  * If RESEND_API_KEY + CONTACT_FROM_EMAIL are set, messages are delivered
- * via Resend to CONTACT_TO_EMAIL (default: fmahlobo@gmail.com).
+ * via Resend to CONTACT_TO_EMAIL (default: fmahlobo91@gmail.com).
  * If email is not configured, returns 503 so the client form can fall back
  * to opening the visitor's mail app (mailto:) — nothing is silently lost.
  */

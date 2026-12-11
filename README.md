@@ -6,7 +6,7 @@ Johannesburg, ZA · Remote worldwide · Open to work.
 Elegant editorial design (serif display type, warm paper + ink, deep olive accent),
 built with **Next.js (App Router) + TypeScript + Tailwind CSS v4**.
 
-Email: [fmahlobo@gmail.com](mailto:fmahlobo@gmail.com) (published publicly on the site)
+Email: [fmahlobo91@gmail.com](mailto:fmahlobo91@gmail.com) (published publicly on the site)
 
 ## Run locally
 
@@ -53,7 +53,7 @@ these in `.env.local` (see `.env.example`):
 ```
 RESEND_API_KEY=re_...
 CONTACT_FROM_EMAIL=Portfolio <hello@yourdomain.co.za>
-CONTACT_TO_EMAIL=fmahlobo@gmail.com
+CONTACT_TO_EMAIL=fmahlobo91@gmail.com
 NEXT_PUBLIC_SITE_URL=https://yourdomain.co.za
 ```
 

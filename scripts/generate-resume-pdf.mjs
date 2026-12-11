@@ -20,7 +20,7 @@ const lines = [
   [26, 56, 756, "/F2", "Fortunate T Mahlobo"],
   [15, 56, 730, "/F1", "AI Developer & Creator"],
   [11, 56, 708, "/F1", "Johannesburg, ZA - Remote worldwide"],
-  [11, 56, 692, "/F1", "fmahlobo@gmail.com - Open to work"],
+  [11, 56, 692, "/F1", "fmahlobo91@gmail.com - Open to work"],
   [11, 56, 664, "/F2", "SUMMARY"],
   [11, 56, 646, "/F1", "AI developer & creator building practical AI systems -"],
   [11, 56, 632, "/F1", "privately-run LLMs, fine-tuning, data analytics, API"],
@@ -44,7 +44,7 @@ const lines = [
   [11, 56, 318, "/F1", "AI & Automation - Desktop & Web Development - Data Analytics"],
   [11, 56, 304, "/F1", ""],
   [11, 56, 276, "/F2", "CONTACT"],
-  [11, 56, 258, "/F1", "fmahlobo@gmail.com - Johannesburg, ZA - Remote worldwide"],
+  [11, 56, 258, "/F1", "fmahlobo91@gmail.com - Johannesburg, ZA - Remote worldwide"],
 ];
 
 const stream = lines

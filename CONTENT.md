@@ -5,7 +5,7 @@ truth every page reads from). Paste filled values in chat in Build mode, or edit
 file directly — no other files need touching for content.
 
 **Already real (leave as-is unless you want a change):**
-name *Fortunate T Mahlobo*, title *AI Developer & Creator*, email *fmahlobo@gmail.com*
+name *Fortunate T Mahlobo*, title *AI Developer & Creator*, email *fmahlobo91@gmail.com*
 (public), cell *071 170 2239, location *Johannesburg, ZA · Remote worldwide*, availability *Open to work*,
 plus the three `principles` (maxims) and default `services`/`skillGroups` copy.
 
