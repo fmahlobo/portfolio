@@ -1,63 +1,86 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Length 2214 >>
-stream
-BT /F2 26 Tf 1 0 0 1 56 756 Tm (Fortunate T Mahlobo) Tj ET
-BT /F1 15 Tf 1 0 0 1 56 730 Tm (AI Developer & Creator) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 708 Tm (Johannesburg, ZA - Remote worldwide) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 692 Tm (fmahlobo91@gmail.com - Open to work) Tj ET
-BT /F2 11 Tf 1 0 0 1 56 664 Tm (SUMMARY) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 646 Tm (AI developer & creator building practical AI systems -) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 632 Tm (privately-run LLMs, fine-tuning, data analytics, API) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 618 Tm (integration, and web/desktop products. Based in) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 604 Tm (Johannesburg, ZA, working remotely worldwide.) Tj ET
-BT /F2 11 Tf 1 0 0 1 56 576 Tm (SKILLS) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 558 Tm (AI & ML: LLMs, Generative AI, Prompt Engineering, RAG,) Tj ET
-BT /F1 11 Tf 1 0 0 1 72 544 Tm (Model Inference, ML fundamentals, NLP, Computer Vision) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 530 Tm (Agents & Data: AI Agents, MCP, Automation, Python, Pandas,) Tj ET
-BT /F1 11 Tf 1 0 0 1 72 516 Tm (Scikit-learn, Data Analytics & Modelling) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 502 Tm (Systems: Local LLM Deployment, Private Servers, Web &) Tj ET
-BT /F1 11 Tf 1 0 0 1 72 488 Tm (Desktop Development - Crafts: Git & GitHub, Accessibility) Tj ET
-BT /F2 11 Tf 1 0 0 1 56 460 Tm (EXPERIENCE) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 442 Tm (2025 - Present - Web Developer - Self-employed \(Remote\)) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 428 Tm (Websites, web apps and integrations for clients.) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 414 Tm (Apr - Oct 2025 - AI Developer \(Internship\) - GrowX) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 400 Tm (Private-server LLMs; LLM features in e-commerce products.) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 378 Tm (Aug - Nov 2024 - BootCamp Assistant - WeThinkCode) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 364 Tm (Onboarding support; assisted with Python questions.) Tj ET
-BT /F2 11 Tf 1 0 0 1 56 336 Tm (SERVICES) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 318 Tm (AI & Automation - Desktop & Web Development - Data Analytics) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 304 Tm () Tj ET
-BT /F2 11 Tf 1 0 0 1 56 276 Tm (CONTACT) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 258 Tm (fmahlobo91@gmail.com - Johannesburg, ZA - Remote worldwide) Tj ET
-endstream
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/BaseFont /Helvetica-BoldOblique /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
 endobj
 6 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<<
+/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+7 0 obj
+<<
+/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+>>
+endobj
+8 0 obj
+<<
+/Author (Fortunate T Mahlobo) /CreationDate (D:20261215102947+02'00') /Creator (\(unspecified\)) /Keywords (Python, LLMs, AI Agents, Machine Learning, Data Analytics, Next.js, REST APIs, Arduino, Johannesburg) /ModDate (D:20261215102947+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (AI Developer | Software Engineer \204 CV) /Title (Fortunate T Mahlobo \204 CV) /Trapped /False
+>>
+endobj
+9 0 obj
+<<
+/Count 1 /Kids [ 6 0 R ] /Type /Pages
+>>
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3201
+>>
+stream
+Gau0EiH*^6'*$h'68LRL8ah4G)_fY9Eg2_DH'%(jH@7`90>\Jm0='YOa\ZmOa59LpNIf#B$>lYJK<3o-m;H(<MhbR4o?:te,P5u1hOf/9o?hB*]XH9YZS<BChYd>lb?)+SeEsZ7?E`7=-f>BQF8J,0NV;8YjVujs.g<<,/;DDtjL]_Z^SSD'3u=m=3*$1,cicQe0c0<*ln:3mV\].7r9]@OqE(F"Y7pPjdrN-Ni$$/0l\bkm^=+NaH_.t&[MeUf9D"(B#SRM9d<@D^$amu'5pO+>S<1*YQd-0s!6,3IcbaWI*\cbFcEhWG!&ZP)J-LprL)AbD5o8@>=9(g+Og8Xp,6GHf?.bn[`qc`#gb*&o?JkYS1<,P=TnmKlDgNk\Sl,JX,0I=;pQWF"'M`N-8i:tO0(un@T`,rXnEiOr.[oJ1^fcdV,g=(r;QFo?>:P'j<T%slHT]>9C\[bk=cV9C]]&#;(j4W"j**Qcgb:R56E8Y@D#IhkD(/P;lLsZ.Ho.C#hHUT2B_l9q);P2"cJkMGh3%Xk2g*n=5PYK;UQY#37n=DC-TU)3*(pnfb0_gdJU!6?02ZJ/a>R6L2UFR]/CImca-1*Zeg)P=@FA;AMC8jtC`j:LQ\6l',Y(tqAsC^YiFksJ#TV0@m>;6'*AgUV+r0E.)k_,d`!01M3*d/Aji\(@6*Z4OPN_uSKZa198FVL-]$^mROq_#`Mp'A*N0;c5"i2Z]M*sTr[%LZdnA-Y&:#L#m$&Q+U;]`6gQt`Xp+W+19eF5#V=G,m+&^LJMM/G9;61>)9EVKMU+@^=mc1ALAE.Q[HG*6N5+l37g82^WA,bC2J!Y+6\.M>BB^4F0Mi?9Wr_QlHGAX!S#Q9K0[ACR00L7bY&LRP]e?]N1U>.LeCOh85NTQdl(1boJ,T4bU+m9;Oi/<&U/`XbQ:QJuOjC`"o[(c'cU8-<-/:/YKPMLb#CO/3d7kVa/qU<9PJgG_a#mt_&3=-tiMfeS:p^bNf/i._'7]>93Xr`ZW7Z`O;5Bh5&L0#'W_*oH6O^lB[=&82$:P%o1$AsLdOo,:YZFNG=1:Z2&'AhH-"[EVid<rakl,"7euT/rll]%uP>U6!2n46;c:8E;32oIZL<_;q:cDA'fpjl#hF6KiL!>\Z+@YqZK&)EqO9+:M2S[P$O5JSl=B0lA-*k(H;-CF<eq+Ss%-/\K+3N.qE#s/%X28q_csglnF_>DjRY]WO]"o.3mKNs_fcNeh1^k$.Hm&mJ[KB]:#K;ri`b]Y`,OV28r[fd7l]oei,uqutGQK;%F:p^atTY20\=qlPG;7akKHMT$H>X-@;ald:5%q5?]eqr%^d0;#Rr/RJD_=nG;K_*O1gT)].;,1cI#na-MfUQ@Z;eMO6>mf"&UWtuX)d2$,%_YblV2EJ^XiLlVInYfqk_',NiSV-#HY_3C90Z/jl*2]]e$OM\U'H<SgPr^ihBbQrB@Hb^)ll!ctTSO)s>.C5_IP):K[$n/XqL6$cR<JNYkXNN?0t!pt+aEe`!<CIXEY1]2.Mr8$.P,G0EhAjuOE"/H$".,WV+:W<Ms3X!ShVDs93n[e;s(N8r=e=\.&,EQQlR)(&Tc+9/q\qK3?7f>bYkHk/ZhfQO-rr@!dM$J`#plc)R_Cs9Eg@JdXR[immr%ED*u\<qS/n&*;t.E]"8qf%nF%eTi>jC\lA<mZ8(t+]JoDPSl)5F2ZSAThsUUqfV1B`o:kUNloZQsMR&?!^T5neh5T]%#OnpTp>;KnVR9XI*qVdr6h4NtUK%_E^e/Q`XZA&K<$uU0HWibn$1`i&22h2D1(6@YpU]1Oh7%_9m`s[mE5RkCqaXpqlhX^]73E6;.qQV5SaP`#h:m66A5q17%CCZ6#0L:EQQ.H:f@-2d[<6!6GCLVuQ+`4^kS%BdR'jJdM&Q``i=(Q/,I>/u%L[h^fl#N.][XrO;4'r=)W42gZ\;PS8Sg1K4Z72unP1!8#@e![I&FQc**bgO@j95U7!3g`qQ6c(8&a*`Vj3(Lb.,!_Q/6RTl)/,eFmn?.o<O+Vg(Y<.T]XF(G?N+R<m^_dQrNcC*g=M0\?sol;RKNE]\4OH7=of5`3_SAYJ['>pF4OmWq?%t+Q,qMfJ\04I_XHMBYIh<@]N-9+,*NY*%,D"=\^HjQ-BbFaUGc%a!#E3<[#4Z<Tp@i!R7jo$#Q.TY/SQ=eOoQsV=]tXTX+<s/=:%+*`:W.O9r2"^P)U89Wur5.^J.<jFXqXBsaGp:q"bIR*(j?L#q>*ki&t!*?LKZO2]"W9ol%V#g=0$He6\TNPjWkO`l=XB=Hb+IV+?7>a]ss)U<)1;1@,<3[YBSEsTZDAo-54f#mIRX7D=/\oJoiSJ%;rFJkHW9B)UFYu^`LJ?`tH!DC/pQDWf?+Q)+Yea4(+jbW#NcNlf`Kp,N5KL]D[S1\D3W_X9t^&cdT<a=q<<g`_9e^NI'bfuS*_9o.Hd8lLqdH_Y/oKt(-RH0>hn?IiM#KPF(Iq8&^^>kiM0D\ZHBMR*`RiH5T'AL:RC?0Q=)BHd>4-A8>`pM"sl]gpcr_L?$$u=d[[6nh&X&u&`3s`JIOURqgK^)g'p>D/k)(-u">iilP"KFC?S&;o+d@CcV;qP\bf24/#Rb9"AH+dnn\1VtDL5id\KrRm\G?kPfdP_YtA7Le8m[PgcU%4*tVJ$X-:2H(PK`N"d.99d\GsUB\:X-!+9Gi3&$^4aG3pip_8$T$1?lmOhm::CI_CU%&7e59icN*S_[I-Qe<@cY6?r=)[nhn:@dTD(H%0NF"Y!2%5!ieHEdLR[#8HOiE8V2j\W_,!'0W/(1H]umnHH5o6':dSBq.q][/!ZNn*Ic\X!$eIh6$i(6G#c07b!N-FqP*/5FVD_TKmJ0L:H(7)MCGAp/)B8#atj^6&F5i9h<MiV=D15(96YXn"M2\m-6_G!8r=#e/"JUQ1llVY8Sh:)#+ZlJAdVR!Os2+:Dlb46BKDQuKA%V%$>6"LX2\bQ>0EJ>?NoK:"h#&t<^tCO<9S/jl-"$"]=b[Dq)l&j4S5`(U!c%RX'1@i:h:u4D"Fo_UD[7q"alo<P3?:@nj0@&rCF0Aqgi%V(_i;=PfdsSS8sgkH_fp\ftqb&h7b&'VcpO6q,()>m[VR[O42J,EmrD5fP:h3$D8@:^Ml@#Oug)RCJ@GbHSn#k]Z;5)1ru`d&Pm1==]rDQW%j8FObafUirt,o?>n..o]H0Lm%'1~>endstream
 endobj
 xref
-0 7
+0 11
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000251 00000 n 
-0000002517 00000 n 
-0000002587 00000 n 
+0000000061 00000 n 
+0000000122 00000 n 
+0000000229 00000 n 
+0000000341 00000 n 
+0000000456 00000 n 
+0000000575 00000 n 
+0000000779 00000 n 
+0000000847 00000 n 
+0000001272 00000 n 
+0000001331 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<<
+/ID 
+[<53c808d8cdf546cee3841564ea11de37><53c808d8cdf546cee3841564ea11de37>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 8 0 R
+/Root 7 0 R
+/Size 11
+>>
 startxref
-2662
+4624
 %%EOF
