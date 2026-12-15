@@ -15,6 +15,15 @@ export type PostMeta = {
 
 export const posts: PostMeta[] = [
   {
+    slug: "top-5-ai-news-december-2026",
+    title: "Top 5 AI news this week — and the papers behind them",
+    description:
+      "Five AI stories from 7–14 December 2026 — a randomized trial for rare-disease diagnosis, agents trying to train their successors, exploration orchestration, a PDE world model, and a 2.74T open-weight MoE — each with its paper linked.",
+    date: "2026-12-15",
+    tags: ["AI News", "Research"],
+    readingTime: "6 min read",
+  },
+  {
     slug: "notes-on-building-for-the-web",
     title: "Notes on building for the web: clarity over cleverness",
     description:
@@ -27,7 +36,7 @@ export const posts: PostMeta[] = [
     slug: "hello-im-fortunate",
     title: "Hello — I'm Fortunate",
     description:
-      "Developer & creator based in Johannesburg, working remotely worldwide. This site is my home base — here's what I'm building and how to reach me.",
+      "AI developer & creator based in Johannesburg, working remotely worldwide. This site is my home base — here's what I'm building and how to reach me.",
     date: "2026-12-09",
     tags: ["About", "Meta"],
     readingTime: "2 min read",

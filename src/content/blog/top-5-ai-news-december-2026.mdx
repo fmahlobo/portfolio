@@ -1,0 +1,55 @@
+Every week a flood of AI papers lands, and most of it is noise. This is my attempt at signal: five pieces of research from **7–14 December 2026** that genuinely move things — a randomized trial for medical AI, agents being benchmarked on training their own successors, models learning to orchestrate exploration, a world model for physics, and a frontier-scale open-weight release. Each one linked to the paper, so you can check the claims yourself.
+
+## 1. RaDaR: a reasoning LLM that helped doctors diagnose rare diseases
+
+Rare diseases are where diagnostic AI could matter most — and where evidence has been thinnest. This week *Nature Medicine* published a randomized physician-assistance trial of **RaDaR** (Rare Disease Navigator), a 32-billion-parameter open-source reasoning model trained on 49,170 publicly available free-text cases plus 104,666 synthetic ones, using reasoning distillation and preference optimisation.
+
+The headline result is a clinical trial, not a benchmark: physicians assisted by RaDaR improved their rare-disease diagnostic accuracy by **21.4 percentage points** over internet search alone (P < 0.0001). In a retrospective cohort, RaDaR ranked the eventual diagnosis in its top five before any clinical suspicion was documented in 61.1% of cases — surfacing the final diagnosis an average of **1.9 months earlier** than the first documented suspicion. It even outperformed much larger open-source models, including the 671B DeepSeek-R1, across benchmarks and external validation sets.
+
+Why it matters: medical AI is finally being held to the standard it should be — randomized evidence, deployable open models, and training recipes for data-scarce domains (the synthetic-data scaling result is a quiet highlight).
+
+[Read the paper — Nature Medicine](https://www.nature.com/articles/s41591-026-04765-0)
+
+## 2. Mini-Frontier-Lab: can agents automate AI research itself?
+
+Recursive self-improvement went from thought experiment to measurable benchmark. **Mini-Frontier-Lab** emulates the frontier-lab development loop: 29 long-horizon, open-ended research tasks on an 8-GPU node, where an agent's deliverable carries from one task into the next — including a "full-loop" setting that chains pre-training, mid-training, SFT, RL and RLHF into building a language model from scratch. Each task has a "frontier bar" set by human experts.
+
+The finding is sobering: across eight frontier models, the best reaches the bar just **3.4% of the time** (pass@1). Behaviourally, agents mostly iterate within their first approach — after seeing a result, they rerun it about five times as often as they pivot to a new idea, usually for little gain.
+
+Why it matters: the gap between "agents that can do research tasks" and "agents that can run a lab" is now quantified, large, and — for anyone building agent systems — a useful reality check on how much scaffolding human judgement still needs to provide.
+
+[Read the paper — arXiv:2612.17333](https://arxiv.org/abs/2612.17333)
+
+## 3. LOrE: teaching language models to orchestrate their own exploration
+
+Long chains-of-thought have a failure mode the authors name **exploration contraction**: as reasoning gets longer, more compute goes into refining approaches already tried instead of exploring new directions. Multi-agent orchestration should fix that, but off-the-shelf LLMs make poor orchestrators — they solve problems themselves, propose redundant directions, and stop early, and bigger models don't fix it.
+
+**LOrE** (Learning to Orchestrate Exploration) trains orchestrators in two stages: mid-training on synthetic rollouts that instil orchestration behaviour, then multi-turn RL combining task rewards with an exploration bonus. The resulting 9B and 27B orchestrators sustain broader exploration and keep improving as test-time compute scales **beyond 1M tokens** on research-level benchmarks in computer science, maths and the natural sciences — with gains generalising to out-of-domain problems too.
+
+Why it matters: as inference-time compute becomes the main scaling axis, *how* models search matters as much as how big they are. Orchestration is a learnable skill, and this is a clean recipe for teaching it.
+
+[Read the paper — arXiv:2612.13552](https://arxiv.org/abs/2612.13552)
+
+## 4. Operator Language Model: a world model for the laws of physics
+
+Most LLM agents asked to solve a physics problem write code, debug it, and hope. Brown University's **Operator Language Model (OLM)** takes a different route: a JEPA trained world model over partial differential equations that learns a latent space organised by each equation's characteristics — no labels needed. Given a written description, sparse measurements, or a few examples, it identifies the governing equation, predicts a solution, and hands off to a classical solver that enforces that equation — dropping error from a few percent to **as low as 10⁻¹¹**. It does this in seconds, versus minutes for frontier LLM agents burning roughly 100,000 tokens per problem, and it reconstructs things never observed directly: unmeasured coupled fields, cylinder wakes, even cerebrospinal fluid flow in a living mouse.
+
+Why it matters: a genuine design fork for scientific AI — embed the equations (reliability) instead of only describing them (accessibility). The predictor-corrector pattern here, fast learned prior plus exact classical correction, will echo far beyond PDEs.
+
+[Read the paper — arXiv:2612.22806](https://arxiv.org/abs/2612.22806)
+
+## 5. MiniMax-M4: open-weight frontier, with SSD-sized context
+
+**MiniMax-M4** is an open-weight, natively multimodal mixture-of-experts model: **2.74 trillion total parameters, 66B active per token, 1M-token context**. The interesting parts are systems-level — model-system co-design pushing training and inference to the hardware power wall, and sparse attention plus KV-cache offloading directly to SSDs so huge contexts fit within memory limits. For reinforcement learning it scales out across clusters with domain-specialist teachers, then scales in by consolidating them into one model via multi-teacher distillation. Among compared open-weight models it tops **27 of 30 benchmarks**, including long-horizon coding and agentic tasks, while delivering better throughput than many smaller models on the benchmark accelerator.
+
+Why it matters: the open-weight frontier keeps closing — and the techniques that matter increasingly are co-design and RL architecture, not just parameter counts.
+
+[Read the paper — arXiv:2612.11484](https://arxiv.org/abs/2612.11484)
+
+---
+
+## The pattern worth noticing
+
+Zoom out and this week rhymes: agents being given *judgement* (when to explore, when to pivot), AI systems required to clear clinical-trial bars instead of demos, learned models paired with exact classical tools, and open releases competing on systems craft. The through-line of my own work — collect data, model it, integrate it, present it clearly — is exactly where these papers are converging too.
+
+Disagree with my ordering? Tell me what I missed — [get in touch](/contact). And if you want this roundup weekly, say so; it might become a regular thing.
