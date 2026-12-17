@@ -5,7 +5,10 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Blog",
-  description: `Writing by ${site.name} on web development, craft and building useful things.`,
+  description: `Writing by ${site.name}, AI developer in South Africa — AI research notes, data analytics and building useful systems.`,
+  alternates: {
+    canonical: "/blog",
+  },
 };
 
 export default function BlogPage() {

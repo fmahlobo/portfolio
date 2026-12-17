@@ -4,7 +4,10 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: `Contact ${site.name} — ${site.availability.toLowerCase()} for roles and ${site.location} / remote projects.`,
+  description: `Contact ${site.name} — AI developer in South Africa, ${site.availability.toLowerCase()} for roles and client projects in ${site.location} and remote worldwide.`,
+  alternates: {
+    canonical: "/contact",
+  },
 };
 
 export default function ContactPage() {

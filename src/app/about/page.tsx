@@ -4,7 +4,10 @@ import { experience, principles, services, site, skillGroups } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "About",
-  description: `About ${site.name} — ${site.title} building practical AI systems (private LLMs, data analytics, web/desktop) in ${site.location}, remote worldwide.`,
+  description: `About ${site.name} — ${site.title} building practical AI systems (private LLMs, fine-tuning, data analytics, web/desktop) in ${site.location} and remote worldwide.`,
+  alternates: {
+    canonical: "/about",
+  },
 };
 
 export default function AboutPage() {

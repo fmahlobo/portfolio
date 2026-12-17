@@ -45,7 +45,7 @@ export default function OpengraphImage() {
           }}
         />
         <div style={{ display: "flex", fontSize: 30, marginTop: 32, color: "#554F45", maxWidth: 900 }}>
-          Clear, useful things for the web — remote worldwide.
+          Practical intelligent systems — private LLMs · data · web/desktop.
         </div>
         <div style={{ display: "flex", fontSize: 24, marginTop: 18, color: "#6F6A5F" }}>{site.email}</div>
       </div>

@@ -32,14 +32,18 @@ export const metadata: Metadata = {
   description: site.description,
   keywords: [
     "Fortunate T Mahlobo",
-    "AI Developer & Creator",
     "AI Developer South Africa",
-    "Web Developer Johannesburg",
+    "AI Developer & Creator",
+    "Freelance AI Developer Johannesburg",
+    "LLM Fine-Tuning South Africa",
+    "Private LLM Deployment",
+    "Data Analytics South Africa",
     "Freelance Developer South Africa",
-    "LLM Fine-Tuning",
-    "Data Analytics",
     "Remote Developer",
   ],
+  alternates: {
+    canonical: "/",
+  },
   authors: [{ name: site.name, url: site.url }],
   creator: site.name,
   openGraph: {
@@ -69,13 +73,38 @@ const personSchema = {
   "@type": "Person",
   name: site.name,
   jobTitle: site.title,
+  description: site.description,
   email: `mailto:${site.email}`,
+  telephone: "+27 71 170 2239",
+  url: site.url,
   address: {
     "@type": "PostalAddress",
     addressLocality: "Johannesburg",
     addressCountry: "ZA",
   },
+  sameAs: Object.values(site.socials).filter((u) => u.length > 0),
+  knowsAbout: [
+    "Large Language Models (LLMs)",
+    "LLM Fine-Tuning",
+    "Generative AI",
+    "Prompt Engineering",
+    "Retrieval-Augmented Generation (RAG)",
+    "AI Agent Development",
+    "Data Analytics",
+    "API Integration",
+    "Local LLM Deployment",
+    "Web Development",
+  ],
+};
+
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: site.name,
   url: site.url,
+  description: site.description,
+  inLanguage: "en-ZA",
+  author: { "@id": `${site.url}/#person` },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -94,6 +123,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
         <Header />
         <main id="main" className="flex-1">

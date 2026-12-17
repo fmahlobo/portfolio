@@ -18,12 +18,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: meta.title,
     description: meta.description,
     keywords: meta.tags,
+    alternates: {
+      canonical: `/blog/${slug}`,
+    },
     openGraph: {
       type: "article",
       title: meta.title,
       description: meta.description,
       publishedTime: meta.date,
       authors: [site.name],
+      url: `${site.url}/blog/${slug}`,
     },
   };
 }
@@ -35,8 +39,33 @@ export default async function BlogPostPage({ params }: Props) {
 
   const { default: Post } = await import(`@/content/blog/${slug}.mdx`);
 
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: meta.title,
+    description: meta.description,
+    datePublished: meta.date,
+    inLanguage: "en-ZA",
+    author: {
+      "@type": "Person",
+      name: site.name,
+      url: site.url,
+      jobTitle: site.title,
+    },
+    publisher: {
+      "@type": "Person",
+      name: site.name,
+      url: site.url,
+    },
+    mainEntityOfPage: `${site.url}/blog/${slug}`,
+  };
+
   return (
     <article className="mx-auto w-full max-w-3xl px-5 py-14 sm:px-8 sm:py-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
       <Link
         href="/blog"
         className="font-mono text-xs tracking-[0.18em] text-muted uppercase hover:text-olive-dark"

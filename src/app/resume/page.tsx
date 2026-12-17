@@ -5,7 +5,10 @@ import { experience, services, site, skillGroups } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Resume",
-  description: `Resume of ${site.name} — ${site.title} in ${site.location}, remote worldwide.`,
+  description: `Resume of ${site.name} — AI developer & creator in ${site.location}, remote worldwide. Private LLMs, fine-tuning, data analytics, web/desktop.`,
+  alternates: {
+    canonical: "/resume",
+  },
 };
 
 export default function ResumePage() {
