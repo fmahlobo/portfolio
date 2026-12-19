@@ -17,14 +17,21 @@ type RevealProps = {
   className?: string;
   /** Stagger delay in milliseconds. */
   delay?: number;
+  /** Entrance personality: calm Silk fade-up, or a springier pop-in. */
+  variant?: "silk" | "pop";
 };
 
 /**
- * Fades content up the first time it enters the viewport.
+ * Reveals content the first time it enters the viewport.
  * Content stays visible without JavaScript, and reduced-motion
  * preferences disable the movement entirely.
  */
-export default function Reveal({ children, className = "", delay = 0 }: RevealProps) {
+export default function Reveal({
+  children,
+  className = "",
+  delay = 0,
+  variant = "silk",
+}: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [armed, setArmed] = useState(false);
   const [visible, setVisible] = useState(false);
@@ -59,7 +66,7 @@ export default function Reveal({ children, className = "", delay = 0 }: RevealPr
   return (
     <div
       ref={ref}
-      className={`reveal ${armed ? "reveal-armed" : ""} ${visible ? "is-visible" : ""} ${className}`}
+      className={`reveal ${variant === "pop" ? "reveal-pop" : ""} ${armed ? "reveal-armed" : ""} ${visible ? "is-visible" : ""} ${className}`}
       style={{ "--reveal-delay": `${delay}ms` } as CSSProperties}
     >
       {children}
