@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import Reveal from "@/components/Reveal";
 
 type Props = {
   number: string;
@@ -11,12 +12,12 @@ type Props = {
 export default function SectionHeading({ number, eyebrow, title, intro }: Props) {
   const id = `section-${number}`;
   return (
-    <div className="mb-10">
+    <Reveal className="mb-10">
       <div className="flex items-center gap-3">
         <span className="font-mono text-xs tracking-[0.2em] text-olive uppercase">
           {number} — {eyebrow}
         </span>
-        <span aria-hidden="true" className="h-px flex-1 bg-line" />
+        <span aria-hidden="true" className="section-rule h-px flex-1 bg-line" />
       </div>
       <h2
         id={id}
@@ -27,6 +28,6 @@ export default function SectionHeading({ number, eyebrow, title, intro }: Props)
       {intro && (
         <p className="mt-3 max-w-2xl leading-7 text-ink/75">{intro}</p>
       )}
-    </div>
+    </Reveal>
   );
 }

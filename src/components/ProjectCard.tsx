@@ -3,9 +3,9 @@ import type { Project } from "@/lib/site";
 export default function ProjectCard({ project, index }: { project: Project; index: number }) {
   const num = String(index + 1).padStart(2, "0");
   return (
-    <article className="group flex flex-col overflow-hidden rounded-xl border border-line bg-white/60 transition-shadow hover:shadow-[0_16px_40px_-24px_rgba(27,25,21,0.35)]">
+    <article className="motion-card group flex flex-col overflow-hidden rounded-xl border border-line bg-white/60 hover:shadow-[0_22px_48px_-24px_rgba(27,25,21,0.38)]">
       <div className="flex h-36 items-end justify-between bg-parchment px-5 pb-4">
-        <span className="font-serif text-6xl leading-none font-medium text-olive/85 italic">
+        <span className="card-number font-serif text-6xl leading-none font-medium text-olive/85 italic">
           {num}
         </span>
         <span className="font-mono text-[0.7rem] tracking-[0.18em] text-muted uppercase">
@@ -43,7 +43,7 @@ export default function ProjectCard({ project, index }: { project: Project; inde
                 href={project.liveUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="font-medium text-olive-dark underline underline-offset-4 hover:text-olive"
+                className="editorial-link font-medium text-olive-dark hover:text-olive"
               >
                 Live site ↗
               </a>
@@ -53,7 +53,7 @@ export default function ProjectCard({ project, index }: { project: Project; inde
                 href={project.codeUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="font-medium text-olive-dark underline underline-offset-4 hover:text-olive"
+                className="editorial-link font-medium text-olive-dark hover:text-olive"
               >
                 Code ↗
               </a>

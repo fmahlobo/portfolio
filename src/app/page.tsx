@@ -1,6 +1,9 @@
 import Link from "next/link";
 import ProjectCard from "@/components/ProjectCard";
+import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
+import SkillMarquee from "@/components/SkillMarquee";
+import SystemsFlow from "@/components/SystemsFlow";
 import { posts, formatDate } from "@/lib/posts";
 import { principles, projects, services, site, skillGroups, testimonials } from "@/lib/site";
 
@@ -44,19 +47,19 @@ export default function Home() {
           <div className="fade-up-delay-2 mt-9 flex flex-wrap items-center gap-3">
             <Link
               href="/work"
-              className="rounded-full bg-ink px-6 py-3 text-sm font-medium text-paper transition-colors hover:bg-olive-dark"
+              className="button-motion rounded-full bg-ink px-6 py-3 text-sm font-medium text-paper hover:bg-olive-dark"
             >
               View selected work
             </Link>
             <Link
               href="/contact"
-              className="rounded-full border border-ink/25 px-6 py-3 text-sm font-medium text-ink transition-colors hover:border-olive hover:text-olive-dark"
+              className="button-motion rounded-full border border-ink/25 px-6 py-3 text-sm font-medium text-ink hover:border-olive hover:text-olive-dark"
             >
               Hire me / Start a project
             </Link>
             <Link
               href="/resume"
-              className="px-2 py-3 text-sm font-medium text-olive-dark underline decoration-olive/40 underline-offset-4 hover:text-olive"
+              className="editorial-link px-2 py-3 text-sm font-medium text-olive-dark hover:text-olive"
             >
               Download resume ↓
             </Link>
@@ -76,8 +79,14 @@ export default function Home() {
               </div>
             ))}
           </dl>
+
+          <Reveal delay={180}>
+            <SystemsFlow />
+          </Reveal>
         </div>
       </section>
+
+      <SkillMarquee />
 
       {/* ——— Selected work ——— */}
       <section aria-labelledby="section-01" className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
@@ -89,14 +98,18 @@ export default function Home() {
         />
         <div className="grid gap-6 md:grid-cols-2">
           {featured.map((project, i) => (
-            <ProjectCard key={project.slug} project={project} index={i} />
+            <Reveal key={project.slug} delay={(i % 2) * 110}>
+              <ProjectCard project={project} index={i} />
+            </Reveal>
           ))}
         </div>
-        <p className="mt-8">
-          <Link href="/work" className="font-medium text-olive-dark underline decoration-olive/40 underline-offset-4 hover:text-olive">
-            See all work →
-          </Link>
-        </p>
+        <Reveal delay={120}>
+          <p className="mt-8">
+            <Link href="/work" className="editorial-link font-medium text-olive-dark hover:text-olive">
+              See all work →
+            </Link>
+          </p>
+        </Reveal>
       </section>
 
       {/* ——— Services / hire ——— */}
@@ -109,28 +122,28 @@ export default function Home() {
             intro="Two ways to work together — a project for your business, or a role on your team. Either way, you get clear communication and code that lasts."
           />
           <div className="grid gap-6 md:grid-cols-3">
-            {services.map((service) => (
-              <article
-                key={service.title}
-                className="flex flex-col rounded-xl border border-line bg-paper p-6"
-              >
-                <h3 className="font-serif text-2xl font-medium tracking-tight text-ink">
-                  {service.title}
-                </h3>
-                <p className="mt-2 flex-1 leading-7 text-ink/75">{service.description}</p>
-                <ul className="mt-4 space-y-1.5 text-sm text-ink/80">
-                  {service.points.map((point) => (
-                    <li key={point} className="flex gap-2">
-                      <span aria-hidden="true" className="text-olive">—</span>
-                      {point}
-                    </li>
-                  ))}
-                </ul>
-              </article>
+            {services.map((service, i) => (
+              <Reveal key={service.title} delay={i * 110} className="h-full">
+                <article className="motion-card flex h-full flex-col rounded-xl border border-line bg-paper p-6">
+                  <h3 className="font-serif text-2xl font-medium tracking-tight text-ink">
+                    {service.title}
+                  </h3>
+                  <p className="mt-2 flex-1 leading-7 text-ink/75">{service.description}</p>
+                  <ul className="mt-4 space-y-1.5 text-sm text-ink/80">
+                    {service.points.map((point) => (
+                      <li key={point} className="flex gap-2">
+                        <span aria-hidden="true" className="text-olive">—</span>
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                </article>
+              </Reveal>
             ))}
           </div>
 
-          <div className="mt-10 grid gap-8 rounded-xl border border-line bg-paper p-6 sm:grid-cols-[1fr_auto] sm:items-center sm:p-8">
+          <Reveal delay={140}>
+            <div className="mt-10 grid gap-8 rounded-xl border border-line bg-paper p-6 sm:grid-cols-[1fr_auto] sm:items-center sm:p-8">
             <div>
               <h3 className="font-serif text-2xl font-medium tracking-tight text-ink">
                 Hiring? Let&apos;s talk.
@@ -153,18 +166,19 @@ export default function Home() {
             <div className="flex flex-col gap-2 sm:items-end">
               <Link
                 href="/resume"
-                className="rounded-full bg-ink px-5 py-2.5 text-center text-sm font-medium text-paper transition-colors hover:bg-olive-dark"
+                className="button-motion rounded-full bg-ink px-5 py-2.5 text-center text-sm font-medium text-paper hover:bg-olive-dark"
               >
                 View resume
               </Link>
               <Link
                 href="/about"
-                className="px-2 py-1 text-sm font-medium text-olive-dark underline underline-offset-4 hover:text-olive"
+                className="editorial-link px-2 py-1 text-sm font-medium text-olive-dark hover:text-olive"
               >
                 More about me →
               </Link>
             </div>
-          </div>
+            </div>
+          </Reveal>
         </div>
       </section>
 
@@ -173,32 +187,42 @@ export default function Home() {
         <SectionHeading number="03" eyebrow="About" title="Building intelligent systems, end to end" />
         <div className="grid gap-10 md:grid-cols-[1.2fr_1fr]">
           <div className="max-w-prose space-y-4 leading-8 text-ink/80">
-            <p>
-              I&apos;m <strong className="font-semibold text-ink">{site.name}</strong>, an AI
-              developer &amp; creator in {site.location}, working remotely worldwide. I build
-              practical AI systems — privately-run language models, API integrations, data
-              tools like Football Analytics, and the web and desktop products around them.
-            </p>
-            <p>
-              From mentoring Python students at WeThinkCode to integrating LLMs into
-              e-commerce at GrowX, my work follows one thread: collect data, model it,
-              integrate it, and present it clearly — simple, robust solutions, finished
-              properly.
-            </p>
-            <p>
-              <Link href="/about" className="font-medium text-olive-dark underline decoration-olive/40 underline-offset-4 hover:text-olive">
-                Read more about me →
-              </Link>
-            </p>
+            <Reveal>
+              <p>
+                I&apos;m <strong className="font-semibold text-ink">{site.name}</strong>, an AI
+                developer &amp; creator in {site.location}, working remotely worldwide. I build
+                practical AI systems — privately-run language models, API integrations, data
+                tools like Football Analytics, and the web and desktop products around them.
+              </p>
+            </Reveal>
+            <Reveal delay={100}>
+              <p>
+                From mentoring Python students at WeThinkCode to integrating LLMs into
+                e-commerce at GrowX, my work follows one thread: collect data, model it,
+                integrate it, and present it clearly — simple, robust solutions, finished
+                properly.
+              </p>
+            </Reveal>
+            <Reveal delay={180}>
+              <p>
+                <Link href="/about" className="editorial-link font-medium text-olive-dark hover:text-olive">
+                  Read more about me →
+                </Link>
+              </p>
+            </Reveal>
           </div>
-          <ul className="space-y-6">
-            {principles.map((p) => (
-              <li key={p.title} className="border-t border-line pt-4">
-                <h3 className="font-serif text-xl font-medium text-ink">{p.title}</h3>
-                <p className="mt-1 leading-7 text-ink/75">{p.text}</p>
-              </li>
-            ))}
-          </ul>
+          <div>
+            <ul className="space-y-6">
+              {principles.map((principle, i) => (
+                <Reveal key={principle.title} delay={i * 90}>
+                  <li className="border-t border-line pt-4">
+                    <h3 className="font-serif text-xl font-medium text-ink">{principle.title}</h3>
+                    <p className="mt-1 leading-7 text-ink/75">{principle.text}</p>
+                  </li>
+                </Reveal>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -208,16 +232,18 @@ export default function Home() {
           <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
             <SectionHeading number="04" eyebrow="Kind words" title="What people say" />
             <div className="grid gap-6 md:grid-cols-3">
-              {visibleTestimonials.map((t) => (
-                <figure key={t.quote} className="flex flex-col rounded-xl border border-line bg-paper p-6">
-                  <blockquote className="flex-1 font-serif text-lg leading-relaxed text-ink/90 italic">
-                    “{t.quote}”
-                  </blockquote>
-                  <figcaption className="mt-5 text-sm">
-                    <span className="font-medium text-ink">{t.attribution}</span>
-                    <span className="block text-muted">{t.role}</span>
-                  </figcaption>
-                </figure>
+              {visibleTestimonials.map((t, i) => (
+                <Reveal key={t.quote} delay={i * 110} className="h-full">
+                  <figure className="motion-card flex h-full flex-col rounded-xl border border-line bg-paper p-6">
+                    <blockquote className="flex-1 font-serif text-lg leading-relaxed text-ink/90 italic">
+                      “{t.quote}”
+                    </blockquote>
+                    <figcaption className="mt-5 text-sm">
+                      <span className="font-medium text-ink">{t.attribution}</span>
+                      <span className="block text-muted">{t.role}</span>
+                    </figcaption>
+                  </figure>
+                </Reveal>
               ))}
             </div>
           </div>
@@ -228,31 +254,35 @@ export default function Home() {
       <section aria-labelledby={`section-${writingNumber}`} className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
         <SectionHeading number={writingNumber} eyebrow="Writing" title="Latest notes" />
         <ul className="divide-y divide-line border-y border-line">
-          {latestPosts.map((post) => (
-            <li key={post.slug}>
-              <Link
-                href={`/blog/${post.slug}`}
-                className="group grid gap-2 py-6 sm:grid-cols-[10rem_1fr] sm:gap-6"
-              >
-                <span className="font-mono text-xs tracking-wide text-muted uppercase">
-                  {formatDate(post.date)}
-                  <span className="block sm:mt-1">{post.readingTime}</span>
-                </span>
-                <span>
-                  <span className="font-serif text-2xl font-medium tracking-tight text-ink group-hover:text-olive-dark">
-                    {post.title}
+          {latestPosts.map((post, i) => (
+            <Reveal key={post.slug} delay={i * 90}>
+              <li>
+                <Link
+                  href={`/blog/${post.slug}`}
+                  className="project-row group grid gap-2 py-6 sm:grid-cols-[10rem_1fr] sm:gap-6"
+                >
+                  <span className="font-mono text-xs tracking-wide text-muted uppercase">
+                    {formatDate(post.date)}
+                    <span className="block sm:mt-1">{post.readingTime}</span>
                   </span>
-                  <span className="mt-1 block leading-7 text-ink/75">{post.description}</span>
-                </span>
-              </Link>
-            </li>
+                  <span>
+                    <span className="font-serif text-2xl font-medium tracking-tight text-ink group-hover:text-olive-dark">
+                      {post.title}
+                    </span>
+                    <span className="mt-1 block leading-7 text-ink/75">{post.description}</span>
+                  </span>
+                </Link>
+              </li>
+            </Reveal>
           ))}
         </ul>
-        <p className="mt-8">
-          <Link href="/blog" className="font-medium text-olive-dark underline decoration-olive/40 underline-offset-4 hover:text-olive">
-            All writing →
-          </Link>
-        </p>
+        <Reveal delay={140}>
+          <p className="mt-8">
+            <Link href="/blog" className="editorial-link font-medium text-olive-dark hover:text-olive">
+              All writing →
+            </Link>
+          </p>
+        </Reveal>
       </section>
 
       {/* ——— CTA ——— */}
@@ -273,13 +303,13 @@ export default function Home() {
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link
               href="/contact"
-              className="rounded-full bg-paper px-6 py-3 text-sm font-medium text-ink transition-colors hover:bg-olive-tint"
+              className="button-motion rounded-full bg-paper px-6 py-3 text-sm font-medium text-ink hover:bg-olive-tint"
             >
               Get in touch
             </Link>
             <a
               href={`mailto:${site.email}`}
-              className="rounded-full border border-paper/40 px-6 py-3 text-sm font-medium text-paper transition-colors hover:border-paper"
+              className="button-motion rounded-full border border-paper/40 px-6 py-3 text-sm font-medium text-paper hover:border-paper"
             >
               {site.email}
             </a>
