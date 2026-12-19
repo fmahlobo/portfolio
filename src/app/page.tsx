@@ -94,7 +94,7 @@ export default function Home() {
           number="01"
           eyebrow="Selected work"
           title="Things I've built & shipped"
-          intro="Selected work across AI systems, data and hardware — privately-run language models, football analytics, API integrations, and an Arduino security build. Different domains, one thread: collect data, model it, integrate it, present it clearly."
+          intro="Selected work across AI systems, data and hardware — privately-run language models, football analytics, API integrations, computer automation, and an Arduino security build. Different domains, one thread: collect data, model it, integrate it, present it clearly."
         />
         <div className="grid gap-5 md:grid-cols-2">
           {featured.map((project, i) => (

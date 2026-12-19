@@ -1,7 +1,7 @@
 {
   "name": "fortunate-mahlobo-portfolio",
   "version": "1.0.0",
-  "description": "Portfolio of Fortunate T Mahlobo — Developer & Creator, Johannesburg ZA, remote worldwide. Next.js elegant editorial site.",
+  "description": "Portfolio of Fortunate T Mahlobo — AI Developer & Creator, Johannesburg ZA, remote worldwide. Next.js elegant editorial site.",
   "private": true,
   "scripts": {
     "dev": "next dev",

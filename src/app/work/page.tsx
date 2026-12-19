@@ -42,8 +42,9 @@ export default function WorkPage() {
       </h1>
       <p className="mt-4 max-w-2xl leading-7 text-ink/75">
         Selected work across AI systems, data and hardware — privately-run language models,
-        football analytics, API integrations, and an Arduino security build. Different
-        domains, one thread: collect data, model it, integrate it, present it clearly.
+        football analytics, API integrations, computer automation, and an Arduino security
+        build. Different domains, one thread: collect data, model it, integrate it, present
+        it clearly.
       </p>
 
       <div className="mt-12 grid gap-6 md:grid-cols-2">

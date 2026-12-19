@@ -1,6 +1,6 @@
 # Fortunate T Mahlobo — Portfolio
 
-Personal portfolio website for **Fortunate T Mahlobo**, Developer & Creator —
+Personal portfolio website for **Fortunate T Mahlobo**, AI Developer & Creator —
 Johannesburg, ZA · Remote worldwide · Open to work.
 
 Elegant editorial design (serif display type, warm paper + ink, deep olive accent),

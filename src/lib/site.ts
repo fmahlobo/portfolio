@@ -80,14 +80,24 @@ export const projects: Project[] = [
     stack: ["REST APIs", "Node.js", "JavaScript"],
   },
   {
+    slug: "llm-computer-automation",
+    title: "LLM-Based Computer Automation System",
+    category: "AI agent / Computer vision",
+    year: "2026",
+    summary:
+      "An AI system that perceives screen content with computer vision, plans actions from natural-language instructions with an LLM, and operates the mouse and keyboard to complete multi-step tasks autonomously.",
+    outcome: "Natural-language instructions turned into reliable multi-step computer actions.",
+    stack: ["OpenAI", "Hugging Face", "Computer Vision"],
+  },
+  {
     slug: "arduino-infrared-alarm",
     title: "Arduino-Based Infrared Alarm",
     category: "Hardware / Embedded Systems",
     year: "2026",
     summary:
-      "An infrared motion-detection alarm built on Arduino — sensors, buzzer and alert logic with reliable trigger handling.",
+      "Infrared sensors continuously monitor for motion; on detection the system sounds an alarm, saves surveillance video and sends an SMS alert via a GSM module.",
     outcome: "Hands-on embedded build: sensing, alerting and dependable triggering in real conditions.",
-    stack: ["Arduino", "C/C++", "Infrared Sensors"],
+    stack: ["Arduino Uno", "C/C++", "Infrared Sensors", "GSM"],
   },
 ];
 
@@ -212,16 +222,16 @@ export const experience: ExperienceEntry[] = [
   {
     period: "2025 — Present",
     role: "Web Developer",
-    org: "Self-employed — Remote worldwide",
+    org: "Self-employed (Freelance) — Remote worldwide",
     description:
-      "Building websites, web apps and integrations for clients — design-to-code builds with a focus on clarity, accessibility and speed.",
+      "Builds websites, web applications and API integrations for clients, from design to deployment — clean, accessible, fast-loading builds focused on clarity and usability.",
   },
   {
-    period: "Apr — Oct 2025",
-    role: "AI Developer (Internship)",
+    period: "Mar — Jun 2025",
+    role: "Software Engineer Intern (AI)",
     org: "GrowX",
     description:
-      "Set up LLMs on private servers; developed and integrated LLM features into e-commerce products.",
+      "Deployed LLMs for fintech products on private servers; developed LLM features for an e-commerce company and built agentic AI workflows.",
   },
   {
     period: "Aug — Nov 2024",
