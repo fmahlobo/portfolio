@@ -12,7 +12,7 @@ type Props = {
 export default function SectionHeading({ number, eyebrow, title, intro }: Props) {
   const id = `section-${number}`;
   return (
-    <Reveal className="mb-10">
+    <Reveal className="mb-8">
       <div className="flex items-center gap-3">
         <span className="font-mono text-xs tracking-[0.2em] text-olive uppercase">
           {number} — {eyebrow}

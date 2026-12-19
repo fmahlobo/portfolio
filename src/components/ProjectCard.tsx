@@ -7,7 +7,7 @@ export default function ProjectCard({ project, index }: { project: Project; inde
       tabIndex={0}
       className="expandable-card motion-card group flex h-full flex-col overflow-hidden rounded-xl border border-line bg-white/60 hover:shadow-[0_22px_48px_-24px_rgba(27,25,21,0.38)]"
     >
-      <div className="flex h-36 items-end justify-between bg-parchment px-5 pb-4">
+      <div className="flex h-28 shrink-0 items-end justify-between bg-parchment px-5 pb-4">
         <span className="card-number font-serif text-6xl leading-none font-medium text-olive/85 italic">
           {num}
         </span>
@@ -16,7 +16,7 @@ export default function ProjectCard({ project, index }: { project: Project; inde
         </span>
       </div>
 
-      <div className="flex flex-1 flex-col px-5 py-5">
+      <div className="flex flex-1 flex-col px-5 py-4">
         <p className="font-mono text-[0.7rem] tracking-[0.18em] text-olive uppercase">
           {project.category}
         </p>

@@ -18,7 +18,7 @@ export default function Home() {
     <>
       {/* ——— Hero ——— */}
       <section aria-labelledby="hero-heading" className="border-b border-line">
-        <div className="mx-auto w-full max-w-6xl px-5 pt-14 pb-16 sm:px-8 sm:pt-20 sm:pb-24">
+        <div className="mx-auto w-full max-w-6xl px-5 pt-10 pb-12 sm:px-8 sm:pt-14 sm:pb-16">
           <p className="fade-up flex flex-wrap items-center gap-x-3 gap-y-2 font-mono text-xs tracking-[0.18em] text-muted uppercase">
             <span className="inline-flex items-center gap-2 rounded-full border border-olive/30 bg-olive-tint px-3 py-1 text-olive-dark">
               <span className="relative flex h-2 w-2">
@@ -65,7 +65,7 @@ export default function Home() {
             </Link>
           </div>
 
-          <dl className="mt-14 grid grid-cols-1 gap-6 border-t border-line pt-8 sm:grid-cols-3">
+          <dl className="mt-10 grid grid-cols-1 gap-5 border-t border-line pt-6 sm:grid-cols-3">
             {[
               { term: "Based in", value: `${site.location} — remote worldwide` },
               { term: "Focus", value: "AI systems, data analytics & web/desktop products" },
@@ -89,22 +89,22 @@ export default function Home() {
       <SkillMarquee />
 
       {/* ——— Selected work ——— */}
-      <section aria-labelledby="section-01" className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+      <section aria-labelledby="section-01" className="mx-auto w-full max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
         <SectionHeading
           number="01"
           eyebrow="Selected work"
           title="Things I've built & shipped"
           intro="Selected work across AI systems, data and hardware — privately-run language models, football analytics, API integrations, and an Arduino security build. Different domains, one thread: collect data, model it, integrate it, present it clearly."
         />
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="grid gap-5 md:grid-cols-2">
           {featured.map((project, i) => (
-            <Reveal key={project.slug} variant="pop" delay={i * 90}>
+            <Reveal key={project.slug} variant="pop" delay={i * 90} className="h-full">
               <ProjectCard project={project} index={i} />
             </Reveal>
           ))}
         </div>
         <Reveal delay={120}>
-          <p className="mt-8">
+          <p className="mt-6">
             <Link href="/work" className="editorial-link font-medium text-olive-dark hover:text-olive">
               See all work →
             </Link>
@@ -114,19 +114,19 @@ export default function Home() {
 
       {/* ——— Services / hire ——— */}
       <section aria-labelledby="section-02" className="border-y border-line bg-parchment/60">
-        <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+        <div className="mx-auto w-full max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
           <SectionHeading
             number="02"
             eyebrow="What I can do for you"
             title="For clients & for teams hiring"
             intro="Two ways to work together — a project for your business, or a role on your team. Either way, you get clear communication and code that lasts."
           />
-          <div className="grid items-start gap-6 md:grid-cols-3">
+          <div className="grid gap-5 md:grid-cols-3">
             {services.map((service, i) => (
-              <Reveal key={service.title} delay={i * 110}>
+              <Reveal key={service.title} delay={i * 110} className="h-full">
                 <article
                   tabIndex={0}
-                  className="service-card motion-card flex flex-col rounded-xl border border-line bg-paper p-6"
+                  className="service-card motion-card flex h-full flex-col rounded-xl border border-line bg-paper p-5"
                 >
                   <h3 className="font-serif text-2xl font-medium tracking-tight text-ink">
                     {service.title}
@@ -147,7 +147,7 @@ export default function Home() {
           </div>
 
           <Reveal delay={140}>
-            <div className="mt-10 grid gap-8 rounded-xl border border-line bg-paper p-6 sm:grid-cols-[1fr_auto] sm:items-center sm:p-8">
+            <div className="mt-8 grid gap-6 rounded-xl border border-line bg-paper p-6 sm:grid-cols-[1fr_auto] sm:items-center sm:p-7">
             <div>
               <h3 className="font-serif text-2xl font-medium tracking-tight text-ink">
                 Hiring? Let&apos;s talk.
@@ -187,9 +187,9 @@ export default function Home() {
       </section>
 
       {/* ——— About snapshot ——— */}
-      <section aria-labelledby="section-03" className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+      <section aria-labelledby="section-03" className="mx-auto w-full max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
         <SectionHeading number="03" eyebrow="About" title="Building intelligent systems, end to end" />
-        <div className="grid gap-10 md:grid-cols-[1.2fr_1fr]">
+        <div className="grid gap-8 md:grid-cols-[1.2fr_1fr]">
           <div className="max-w-prose space-y-4 leading-8 text-ink/80">
             <Reveal>
               <p>
@@ -216,7 +216,7 @@ export default function Home() {
             </Reveal>
           </div>
           <div>
-            <ul className="space-y-6">
+            <ul className="space-y-5">
               {principles.map((principle, i) => (
                 <Reveal key={principle.title} delay={i * 90}>
                   <li className="border-t border-line pt-4">
@@ -233,9 +233,9 @@ export default function Home() {
       {/* ——— Testimonials (hidden until real quotes are added) ——— */}
       {visibleTestimonials.length > 0 && (
         <section aria-labelledby="section-04" className="border-y border-line bg-parchment/60">
-          <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
+          <div className="mx-auto w-full max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
             <SectionHeading number="04" eyebrow="Kind words" title="What people say" />
-            <div className="grid gap-6 md:grid-cols-3">
+            <div className="grid gap-5 md:grid-cols-3">
               {visibleTestimonials.map((t, i) => (
                 <Reveal key={t.quote} delay={i * 110} className="h-full">
                   <figure className="motion-card flex h-full flex-col rounded-xl border border-line bg-paper p-6">
@@ -255,7 +255,7 @@ export default function Home() {
       )}
 
       {/* ——— Latest writing ——— */}
-      <section aria-labelledby={`section-${writingNumber}`} className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+      <section aria-labelledby={`section-${writingNumber}`} className="mx-auto w-full max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
         <SectionHeading number={writingNumber} eyebrow="Writing" title="Latest notes" />
         <ul className="divide-y divide-line border-y border-line">
           {latestPosts.map((post, i) => (
@@ -263,7 +263,7 @@ export default function Home() {
               <li>
                 <Link
                   href={`/blog/${post.slug}`}
-                  className="project-row group grid gap-2 py-6 sm:grid-cols-[10rem_1fr] sm:gap-6"
+                  className="project-row group grid gap-2 py-5 sm:grid-cols-[10rem_1fr] sm:gap-6"
                 >
                   <span className="font-mono text-xs tracking-wide text-muted uppercase">
                     {formatDate(post.date)}
@@ -281,7 +281,7 @@ export default function Home() {
           ))}
         </ul>
         <Reveal delay={140}>
-          <p className="mt-8">
+          <p className="mt-6">
             <Link href="/blog" className="editorial-link font-medium text-olive-dark hover:text-olive">
               All writing →
             </Link>
@@ -291,7 +291,7 @@ export default function Home() {
 
       {/* ——— CTA ——— */}
       <section aria-labelledby="cta-heading" className="border-t border-line bg-ink text-paper">
-        <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
+        <div className="mx-auto w-full max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
           <p className="font-mono text-xs tracking-[0.2em] text-paper/60 uppercase">
             {site.availability} · {site.location} · {site.remote}
           </p>

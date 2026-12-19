@@ -20,7 +20,7 @@ export default function SkillMarquee() {
       aria-label="Selected skills"
       className="skill-marquee overflow-hidden border-b border-line bg-parchment/50 print:hidden"
     >
-      <div className="skill-marquee-track py-3">
+      <div className="skill-marquee-track py-2.5">
         {[0, 1].map((copy) => (
           <ul key={copy} aria-hidden={copy === 1 || undefined} className="flex shrink-0 items-center">
             {skills.map((skill) => (

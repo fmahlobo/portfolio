@@ -15,7 +15,7 @@ export default function SystemsFlow() {
   return (
     <ol
       aria-label="Working method: collect, model, integrate, present"
-      className="mt-12 grid grid-cols-2 gap-x-6 gap-y-8 lg:grid-cols-4"
+      className="mt-10 grid grid-cols-2 gap-x-5 gap-y-6 lg:grid-cols-4"
     >
       {steps.map((step, index) => (
         <li key={step.label} className="flow-step relative">
