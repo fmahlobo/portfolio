@@ -94,18 +94,21 @@ export const projects: Project[] = [
 export const services = [
   {
     title: "AI & Automation",
+    teaser: "Private LLMs, fine-tuning and practical automations for real products.",
     description:
       "LLM fine-tuning, API integrations and workflow automation that remove repetitive work and unlock new product features.",
     points: ["LLM fine-tuning & prompt engineering", "API integrations", "Workflow automation"],
   },
   {
     title: "Desktop & Web Development",
+    teaser: "Polished desktop and web applications, built to be maintained.",
     description:
       "Desktop and web software built with modern stacks — from polished interfaces to complete applications.",
     points: ["Web applications", "Desktop applications", "APIs & integrations"],
   },
   {
     title: "Data Analytics",
+    teaser: "Clear dashboards and analysis that turn raw data into decisions.",
     description:
       "Dashboards and analysis that turn raw data into clear decisions — the same thinking behind the football analytics work.",
     points: ["Data dashboards", "Reporting & visualisation", "Performance insights"],

@@ -286,6 +286,47 @@
   transform: translateY(-2px);
 }
 
+/* Services: teaser first, details expand on hover/focus. */
+.service-card {
+  cursor: default;
+}
+
+.service-card-details {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition:
+    grid-template-rows 0.55s var(--motion-silk),
+    opacity 0.4s ease,
+    transform 0.55s var(--motion-silk);
+}
+
+.service-card:hover .service-card-details,
+.service-card:focus-within .service-card-details {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.service-card-list {
+  min-height: 0;
+  overflow: hidden;
+  list-style: disc;
+  padding-left: 1.15rem;
+  color: rgb(27 25 21 / 0.8);
+  font-size: 0.875rem;
+  line-height: 1.55rem;
+}
+
+.service-card-list li::marker {
+  color: var(--color-olive);
+}
+
+.service-card-list li + li {
+  margin-top: 0.35rem;
+}
+
 .card-number {
   display: inline-block;
   transition: transform 0.65s var(--motion-silk);
@@ -346,6 +387,15 @@
   .button-motion,
   .button-motion:hover,
   .button-motion:active {
+    transform: none;
+    transition: none;
+  }
+
+  .service-card-details,
+  .service-card:hover .service-card-details,
+  .service-card:focus-within .service-card-details {
+    grid-template-rows: 1fr;
+    opacity: 1;
     transform: none;
     transition: none;
   }

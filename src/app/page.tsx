@@ -121,22 +121,26 @@ export default function Home() {
             title="For clients & for teams hiring"
             intro="Two ways to work together — a project for your business, or a role on your team. Either way, you get clear communication and code that lasts."
           />
-          <div className="grid gap-6 md:grid-cols-3">
+          <div className="grid items-start gap-6 md:grid-cols-3">
             {services.map((service, i) => (
-              <Reveal key={service.title} delay={i * 110} className="h-full">
-                <article className="motion-card flex h-full flex-col rounded-xl border border-line bg-paper p-6">
+              <Reveal key={service.title} delay={i * 110}>
+                <article
+                  tabIndex={0}
+                  className="service-card motion-card flex flex-col rounded-xl border border-line bg-paper p-6"
+                >
                   <h3 className="font-serif text-2xl font-medium tracking-tight text-ink">
                     {service.title}
                   </h3>
-                  <p className="mt-2 flex-1 leading-7 text-ink/75">{service.description}</p>
-                  <ul className="mt-4 space-y-1.5 text-sm text-ink/80">
-                    {service.points.map((point) => (
-                      <li key={point} className="flex gap-2">
-                        <span aria-hidden="true" className="text-olive">—</span>
-                        {point}
-                      </li>
-                    ))}
-                  </ul>
+                  <p className="mt-2 text-sm leading-6 text-muted">
+                    {service.teaser ?? service.description}
+                  </p>
+                  <div className="service-card-details" aria-hidden="false">
+                    <ul className="service-card-list mt-4">
+                      {service.points.map((point) => (
+                        <li key={point}>{point}</li>
+                      ))}
+                    </ul>
+                  </div>
                 </article>
               </Reveal>
             ))}
