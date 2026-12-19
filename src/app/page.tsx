@@ -22,8 +22,8 @@ export default function Home() {
           <p className="fade-up flex flex-wrap items-center gap-x-3 gap-y-2 font-mono text-xs tracking-[0.18em] text-muted uppercase">
             <span className="inline-flex items-center gap-2 rounded-full border border-olive/30 bg-olive-tint px-3 py-1 text-olive-dark">
               <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-olive opacity-60" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-olive" />
+                <span className="availability-ping absolute inline-flex h-full w-full animate-ping rounded-full opacity-70" />
+                <span className="availability-dot relative inline-flex h-2 w-2 rounded-full" />
               </span>
               {site.availability}
             </span>
