@@ -327,6 +327,46 @@
   margin-top: 0.35rem;
 }
 
+/* Project cards: summary first, details expand on hover/focus. */
+.expandable-card-details {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition:
+    grid-template-rows 0.55s var(--motion-silk),
+    opacity 0.4s ease,
+    transform 0.55s var(--motion-silk);
+}
+
+.expandable-card:hover .expandable-card-details,
+.expandable-card:focus-within .expandable-card-details {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.expandable-card-details-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.expandable-card-list {
+  list-style: disc;
+  padding-left: 1.15rem;
+  color: rgb(27 25 21 / 0.82);
+  font-size: 0.875rem;
+  line-height: 1.55rem;
+}
+
+.expandable-card-list li::marker {
+  color: var(--color-olive);
+}
+
+.expandable-card-list li + li {
+  margin-top: 0.35rem;
+}
+
 .card-number {
   display: inline-block;
   transition: transform 0.65s var(--motion-silk);
@@ -393,7 +433,10 @@
 
   .service-card-details,
   .service-card:hover .service-card-details,
-  .service-card:focus-within .service-card-details {
+  .service-card:focus-within .service-card-details,
+  .expandable-card-details,
+  .expandable-card:hover .expandable-card-details,
+  .expandable-card:focus-within .expandable-card-details {
     grid-template-rows: 1fr;
     opacity: 1;
     transform: none;
