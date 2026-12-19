@@ -22,7 +22,7 @@ export default function SystemsFlow() {
           <div className="relative z-[1] flex items-center gap-3">
             <span
               className="flow-node"
-              style={{ "--flow-delay": `${index * 0.45}s` } as CSSProperties}
+              style={{ "--flow-delay": `${index * 0.8}s` } as CSSProperties}
               aria-hidden="true"
             >
               <span className="flow-node-dot" />
